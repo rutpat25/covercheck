@@ -1,0 +1,10 @@
+streamlit>=1.50
+numpy>=1.26
+rank-bm25>=0.2.2
+fastembed>=0.5
+google-genai>=1.0
+openai>=1.40
+pypdf>=5.0
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0

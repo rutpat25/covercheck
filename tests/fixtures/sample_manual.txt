@@ -1,0 +1,86 @@
+Medicare National Coverage Determinations
+Manual
+Chapter 1, Part 4 (Sections 200 - 310.1)
+Coverage Determinations
+TEST FIXTURE ONLY: short made-up text that imitates the manual's layout. Not real policy.
+Table of Contents
+(Rev. 99999; Issued: 01-01-26)
+Transmittals for Chapter 1, Part 4
+200 - Pharmacology
+210 - Prevention
+210.14 - Screening for Lung Cancer with Low Dose Computed Tomography (LDCT)
+(Effective February 10, 2022)
+240 - Respiratory System
+240.4 - Continuous Positive Airway Pressure (CPAP) Therapy for Obstructive Sleep Apnea (OSA)
+(Effective March 13, 2008)
+240.4.1 - Sleep Testing for Obstructive Sleep Apnea (OSA) (Effective March 3, 2009)
+240.6 - Transvenous (Catheter) Pulmonary Embolectomy (RETIRED)
+160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)
+3
+200 - Pharmacology
+(Rev. 1, 10-03-03)
+No coverage determinations
+210 - Prevention
+(Rev. 1, 10-03-03)
+210.14 - Screening for Lung Cancer with Low Dose Computed Tomography
+(LDCT) (Effective February 10, 2022)
+(Rev. 11500, Issued: 06-01-22, Effective: 02-10-22,
+Implementation: 10-03-22)
+A. General
+Lung cancer screening with a low dose CT scan looks for early cancer in people at high risk.
+This fixture paragraph is invented for software tests only.
+B. Nationally Covered Indications
+Medicare covers one LDCT screening per year when the beneficiary is between 50 and 77 years old,
+has no signs or symptoms of lung cancer, has a smoking history of at least 20 pack-years, and
+currently smokes or quit within the last 15 years.
+Before the first screening, the beneficiary must have a counseling and shared decision-making visit
+that uses a decision aid and is documented in the medical record.
+C. Nationally Non-Covered Indications
+Screening outside these criteria is not covered.
+D. Other
+N/A
+(This NCD last reviewed February 2022.)
+4
+240 - Respiratory System
+(Rev. 1, 10-03-03)
+240.4 - Continuous Positive Airway Pressure (CPAP) Therapy For Obstructive Sleep
+Apnea (OSA) (Effective March 13, 2008)
+(Rev. 96, Issued: 10-15-08, Effective: 03-13-08, Implementation: 08-04-08)
+A. General
+CPAP is a non-invasive treatment that keeps the airway open with air pressure during sleep.
+The apnea-hypopnea index (AHI) is the number of apneas plus hypopneas per hour of sleep.
+B. Nationally Covered Indications
+CPAP is covered for an initial 12-week trial for adults with OSA diagnosed by a sleep test.
+Coverage continues after the trial if the patient benefits from the therapy.
+The patient must have an AHI of 15 or more events per hour, or an AHI of 5 to 14 events per hour
+with excessive daytime sleepiness, impaired cognition, mood disorders, insomnia, hypertension,
+heart disease, or a history of stroke.
+C. Nationally Non-Covered Indications
+CPAP for OSA diagnosed by tests other than an approved sleep test is not covered.
+D. Other
+N/A
+(This NCD last reviewed March 2008.)
+5
+240.4.1 - Sleep Testing for Obstructive Sleep Apnea (OSA) (Effective March 3, 2009)
+(Rev. 105, Issued: 05-01-09, Effective: 03-03-09, Implementation: 06-01-09)
+A. General
+Sleep tests measure breathing during sleep to diagnose obstructive sleep apnea.
+B. Nationally Covered Indications
+Type I polysomnography in a sleep lab and certain home sleep tests (Type II, III and IV) are covered
+when ordered by the treating physician to diagnose OSA in a patient with clinical signs and symptoms.
+(This NCD last reviewed March 2009.)
+240.6 - Transvenous (Catheter) Pulmonary Embolectomy (RETIRED)
+(Rev. 200, Issued: 01-01-15)
+This section has been retired and is kept here only so the test can check retired handling.
+It used to describe a catheter procedure for removing a clot from the lung arteries.
+6
+160.27 - Transcutaneous Electrical Nerve Stimulation (TENS) for Chronic Low Back Pain (CLBP)
+(Rev. 144, Issued: 08-01-12, Effective: 06-08-12, Implementation: 07-02-12)
+A. General
+TENS sends small electrical pulses through the skin to reduce pain.
+B. Nationally Covered Indications
+TENS for chronic low back pain is covered only for beneficiaries enrolled in an approved clinical study
+under coverage with evidence development.
+C. Nationally Non-Covered Indications
+Outside of an approved study, TENS is not reasonable and necessary for chronic low back pain.
+(This NCD last reviewed June 2012.)

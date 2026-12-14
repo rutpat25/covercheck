@@ -1,0 +1,15 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# big or rebuildable data (the index in data/index IS committed so the app can load it)
+data/raw/
+data/processed/
+data/feedback.csv
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/

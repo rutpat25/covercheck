@@ -1,0 +1,9 @@
+{
+  "embedder": "fastembed:BAAI/bge-small-en-v1.5",
+  "built_at": "2026-12-14T10:58:16+00:00",
+  "n_chunks": 1097,
+  "n_ncds": 351,
+  "dim": 384,
+  "chunk_max_chars": 1500,
+  "source": "Medicare NCD Manual, Pub. 100-03, Chapter 1, Parts 1-4"
+}
